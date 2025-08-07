@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head><title>job application form</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1 class="form-title">Application Form</h1>
+        <form class="application-form">
+            <div class="form-row">
+                <lable for="first-name">First Name</lable>
+                <input type="text" id="first-name" name="first-name" class="input-field" required>
+            </div>
+             <div class="form-row">
+                <lable for="last-name">Last Name</lable>
+                <input type="text" id="last-name" name="last-name" class="input-field" required>
+             </div>
+              <div class="form-row">
+                <lable for="dob">Date of Birth</lable>
+                <input type="date" id="dob" name="dob" class="input-field" required>
+             </div>
+             <div class="form-row">
+                <lable for="age">Age</lable>
+                <input type="number" id="age" name="age" class="input-field" readonly>
+             </div>
+             <div class="form-row">
+                <lable for="gender">Gender</lable>
+                <input type="radio" id="male" name="gender"  value="male" class="radio-input" required>
+                <lable for="gender">Male</lable>
+                <input type="radio" id="female" name="gender"  value="female" class="radio-input" required>
+                <lable for="gender">Female</lable>
+                <input type="radio" id="others" name="gender"  value="others" class="radio-input" required>
+                <lable for="gender">Others</lable>
+                
+             </div>
+              <div class="form-row">
+                <lable for="email">Email</lable>
+                <input type="email" id="email" name="email" class="input-field" required>
+             </div>
+              <div class="form-row">
+                <lable for="age">Position Available</lable>
+                <input type="checkbox" id="junior" name="position" value="junior" class="input-field" >
+                 <lable for="age">Junior Developer</lable>
+                 <input type="checkbox" id="mid-level" name="position" value="mid-level" class="input-field" >
+                 <lable for="age">Mid-level Developer</lable>
+                 <input type="checkbox" id="Senior" name="position" value="Senior" class="input-field" >
+                 <lable for="age">Senior Developer</lable>
+             </div>
+              <div class="form-row">
+                <lable for="age">Programming Languages</lable>
+                <input type="checkbox" id="java" name="language" value="java" class="input-field" >
+                 <lable for="age">Java</lable>
+                 <input type="checkbox" id="javascript" name="language" value="javascript" class="input-field" >
+                 <lable for="age">JavaScript</lable>
+                 <input type="checkbox" id="python" name="language" value="python" class="input-field" >
+                 <lable for="age">Python</lable>
+             </div>
+             <div class="form-row">
+                <lable for="password">Password</lable>
+                <input type="password" id="password" name="password" class="input-field" required>
+             </div>
+              <div class="form-row">
+                <lable for="password">Confirm-Password</lable>
+                <input type="password" id="confirm-password" name="confirm-password" class="input-field" required>
+             </div>
+             <div class="form-row">
+                <input type="submit" value="submit"class="btn submit-btn" required>
+                <input type="reset" value="reset"class="btn reset-btn" required>
+             </div>
+        </form>
+        <script src="script.js"></script>
+    </body>
+</html>
